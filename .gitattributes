@@ -1,0 +1,5 @@
+* text=auto
+index.html -text
+src/* -text
+verification/*.json -text
+*.png binary

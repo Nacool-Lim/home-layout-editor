@@ -1,0 +1,18 @@
+{
+  "version": "4.0.0",
+  "released": "2026-12-11",
+  "entry": "index.html",
+  "sha256": "4117bf99640032000f9e8770852873cda5a10911be24ae1fd781c2f3ba5afef5",
+  "frozen": true,
+  "sockets": [
+    18,
+    25,
+    23
+  ],
+  "switches": [
+    10,
+    9,
+    8
+  ],
+  "storage": "browser-local; JSON import/export; no shared realtime state"
+}

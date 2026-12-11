@@ -1,0 +1,192 @@
+{
+  "result": [
+    {
+      "firstLoadCounts": true,
+      "noV2Candidates": true,
+      "uniqueOfficialIds": true
+    },
+    {
+      "FL220Is110VHeight220": true,
+      "dedicated110Height150": true,
+      "wet110Height110": true,
+      "unlabelled220NotClaimed": true,
+      "upperRoom70vs110": true,
+      "desk90and30": true
+    },
+    {
+      "singleDoubleTypes": true,
+      "switchesRangeNotPointHeight": true
+    },
+    {
+      "everyOfficialMounted": true,
+      "stairPointsMountedToStairWall": true,
+      "outsideACLeaderUsesWall": true
+    },
+    {
+      "clickKeepsDrawingHeight": true
+    },
+    {
+      "splitHeightMarker": "OFF-插座-2F-P1-30-1",
+      "selectable": true
+    },
+    {
+      "splitHeightMarker": "OFF-插座-2F-P1-30-2",
+      "selectable": true
+    },
+    {
+      "floor": 1,
+      "type": "插座",
+      "wall": 0,
+      "verticalChangesOnlyHeight": true,
+      "downReturns": true
+    },
+    {
+      "floor": 1,
+      "type": "插座",
+      "wall": 1,
+      "verticalChangesOnlyHeight": true,
+      "downReturns": true
+    },
+    {
+      "floor": 1,
+      "type": "開關",
+      "wall": 0,
+      "verticalChangesOnlyHeight": true,
+      "downReturns": true
+    },
+    {
+      "floor": 1,
+      "type": "開關",
+      "wall": 1,
+      "verticalChangesOnlyHeight": true,
+      "downReturns": true
+    },
+    {
+      "floor": 2,
+      "type": "插座",
+      "wall": 0,
+      "verticalChangesOnlyHeight": true,
+      "downReturns": true
+    },
+    {
+      "floor": 2,
+      "type": "插座",
+      "wall": 1,
+      "verticalChangesOnlyHeight": true,
+      "downReturns": true
+    },
+    {
+      "floor": 2,
+      "type": "開關",
+      "wall": 0,
+      "verticalChangesOnlyHeight": true,
+      "downReturns": true
+    },
+    {
+      "floor": 2,
+      "type": "開關",
+      "wall": 1,
+      "verticalChangesOnlyHeight": true,
+      "downReturns": true
+    },
+    {
+      "floor": 3,
+      "type": "插座",
+      "wall": 0,
+      "verticalChangesOnlyHeight": true,
+      "downReturns": true
+    },
+    {
+      "floor": 3,
+      "type": "插座",
+      "wall": 1,
+      "verticalChangesOnlyHeight": true,
+      "downReturns": true
+    },
+    {
+      "floor": 3,
+      "type": "開關",
+      "wall": 0,
+      "verticalChangesOnlyHeight": true,
+      "downReturns": true
+    },
+    {
+      "floor": 3,
+      "type": "開關",
+      "wall": 1,
+      "verticalChangesOnlyHeight": true,
+      "downReturns": true
+    },
+    {
+      "undoHeight": true
+    },
+    {
+      "saveReload": true
+    },
+    {
+      "actualExport": true,
+      "heightProvenancePreserved": true
+    },
+    {
+      "actualV3Import": true
+    },
+    {
+      "actualOldV3ConfigPreserved": true
+    },
+    {
+      "oldFurniturePreserved": true,
+      "oldManualHeightsPreserved": true,
+      "all93OfficialMerged": true
+    },
+    {
+      "mergeIdempotent": true
+    },
+    {
+      "sameOfficialIdNotOverwritten": true
+    },
+    {
+      "actualV1ImportFurniture": true,
+      "V1ManualHToElevation": true
+    },
+    {
+      "furnitureDrag": true,
+      "furnitureRotation": true
+    },
+    {
+      "topDragKeepsHeight": true,
+      "topDragMovesAlongWall": true
+    },
+    {
+      "changeWallKeepsHeight": true
+    },
+    {
+      "keyboardHeight": true
+    },
+    {
+      "panDragScreenDelta": true,
+      "panDoesNotMoveObjects": true
+    },
+    {
+      "trueHorizontalPitch": true,
+      "horizontalDepthHasNoVerticalSlope": true,
+      "heightStillProjectsUp": true
+    },
+    {
+      "horizontalViewElectricalDragChangesHeightOnly": true
+    },
+    {
+      "mouseOrbitChangesPitch": true
+    },
+    {
+      "cameraPersists": true,
+      "viewReloadKeepsData": true
+    },
+    {
+      "resetCamera": true
+    },
+    {
+      "runtimeErrors": []
+    }
+  ],
+  "failures": []
+}
